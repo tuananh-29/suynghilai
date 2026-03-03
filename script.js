@@ -30,6 +30,6 @@ yesBtn.addEventListener('click', () => {
     noBtn.style.display = 'none';
 
     setTimeout(() => {
-        window.location.href = "https://m.me/LINK_FACEBOOK_CUA_BAN"; 
+        window.location.href = "https://www.facebook.com/tuananh.ngle.75/"; 
     }, 2000); 
 });
